@@ -27,12 +27,6 @@ p + p { margin-top: .8rem; }
 .container { width: min(1140px, 92%); margin-inline: auto; }
 .muted { color: var(--muted); font-weight: 400; }
 
-.flag-stripe { display: flex; height: 5px; }
-.flag-stripe span { flex: 1; }
-.flag-stripe span:nth-child(1) { background: var(--red); }
-.flag-stripe span:nth-child(2) { background: var(--yellow); }
-.flag-stripe span:nth-child(3) { background: var(--green); }
-
 /* Buttons */
 .btn {
   display: inline-block; padding: .85rem 1.5rem; border-radius: 999px; font-weight: 700;
@@ -109,7 +103,7 @@ p + p { margin-top: .8rem; }
   content: "✓"; position: absolute; left: 0; top: .1rem; width: 1.4rem; height: 1.4rem; border-radius: 50%;
   background: var(--green); color: #fff; font-size: .8rem; display: grid; place-items: center; font-weight: 700;
 }
-.price-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.2rem 1.4rem; background: var(--bg-soft); border-radius: var(--radius); border-left: 5px solid var(--orange); }
+.price-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.2rem 1.4rem; background: var(--bg-soft); border-radius: var(--radius); }
 .price-row .big { font-family: "Archivo Black", sans-serif; font-size: 2rem; color: var(--orange); }
 
 .cards-mini { display: grid; gap: .8rem; margin: 1.5rem 0 1.8rem; }
@@ -118,11 +112,8 @@ p + p { margin-top: .8rem; }
 .mini span { font-size: .95rem; }
 
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
-.card { background: #fff; border-radius: var(--radius); padding: 1.8rem 1.5rem; box-shadow: var(--shadow); border-top: 4px solid var(--green); transition: transform .2s; }
+.card { background: #fff; border-radius: var(--radius); padding: 1.8rem 1.5rem; box-shadow: var(--shadow); transition: transform .2s; }
 .card:hover { transform: translateY(-6px); }
-.card:nth-child(2) { border-top-color: var(--orange); }
-.card:nth-child(3) { border-top-color: var(--navy); }
-.card:nth-child(4) { border-top-color: var(--yellow); }
 .card-icon { font-size: 2rem; margin-bottom: .8rem; }
 .card p { color: var(--muted); font-size: .95rem; }
 
